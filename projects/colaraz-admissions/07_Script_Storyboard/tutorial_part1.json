@@ -1,0 +1,80 @@
+{
+ "intro": [
+  [
+   "i1",
+   "Welcome to Colaraz Admissions: your all-in-one hub for finding the right program, building your profile, and tracking every application.",
+   "[Title card]"
+  ],
+  [
+   "i2",
+   "In this first part, we'll create your account and log in. Let's get started.",
+   "[Title card chips]"
+  ]
+ ],
+ "signup": [
+  [
+   "s1",
+   "Head to admission dot colaraz dot net. If you're new here, click Sign Up at the bottom of the login page.",
+   "[Login page, click Sign Up]"
+  ],
+  [
+   "s2",
+   "The signup form needs just a few details. Enter your first and last name exactly as they appear on your official documents.",
+   "[Type Sarah / Ahmed]"
+  ],
+  [
+   "s3",
+   "Next, choose your country code and enter your mobile number.",
+   "[Open +92 picker, type phone]"
+  ],
+  [
+   "s4",
+   "Then add your email address. This is where your verification link will be sent.",
+   "[Type email]"
+  ],
+  [
+   "s5",
+   "Don't have an email yet? Tick, I don't have an email address, and you can add one later.",
+   "[Point at checkbox]"
+  ],
+  [
+   "s6",
+   "Create a password with at least eight characters, and confirm it. Use the eye icon to double-check what you typed.",
+   "[Type passwords, click eye]"
+  ],
+  [
+   "s7",
+   "Complete the captcha, then click Signup.",
+   "[Point at captcha, Signup]"
+  ],
+  [
+   "s8",
+   "Prefer one click? You can also sign up with your Google or Facebook account.",
+   "[Point at Google / Facebook]"
+  ]
+ ],
+ "login": [
+  [
+   "l1",
+   "Coming back later? Simply log in with your email address and password.",
+   "[Type email + password]"
+  ],
+  [
+   "l2",
+   "Tick Remember me to stay signed in on your own computer.",
+   "[Click Remember me]"
+  ],
+  [
+   "l3",
+   "And if you ever forget your password, click Forgot Password. We'll email you a secure reset link that's valid for ten minutes.",
+   "[Forgot Password page]"
+  ]
+ ],
+ "outro": [
+  [
+   "o2",
+   "That's your account set up! In part two, we'll explore your dashboard and build your profile.",
+   "[Up-next card]"
+  ]
+ ]
+}

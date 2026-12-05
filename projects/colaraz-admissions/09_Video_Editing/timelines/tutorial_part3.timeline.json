@@ -1,0 +1,114 @@
+{
+ "video": "tutorial_part3",
+ "fps": 30,
+ "xfade": 0.4,
+ "lead": 0.5,
+ "tail": 0.5,
+ "line_gap": 0.25,
+ "follow": 3.2,
+ "tighten": {
+  "max_gap": 0.6,
+  "max_speed": 4.0
+ },
+ "card_dur": 2.2,
+ "drop": [
+  "g4"
+ ],
+ "caption_chars": 60,
+ "voice_rms_db": -18,
+ "loudnorm": -16,
+ "music": {
+  "gain_db": -24,
+  "seed": 7,
+  "chord_len": 8.0,
+  "fade_in": 2.5,
+  "fade_out": 4.0
+ },
+ "segment_overlays": false,
+ "defaults": {
+  "zoom": 1.3
+ },
+ "segments": [
+  {
+   "name": "00_intro",
+   "card": "05_Screen_Recordings/raw/cards_t3_intro.mp4",
+   "lines": [
+    "k1"
+   ]
+  },
+  {
+   "name": "01_ch",
+   "card": "05_Screen_Recordings/raw/cards_c4.mp4",
+   "lines": []
+  },
+  {
+   "name": "02_interests",
+   "scene": "interests",
+   "chapter": "04 · Find your program",
+   "zoom": 1.3,
+   "overview": [
+    "n1"
+   ]
+  },
+  {
+   "name": "03_programs",
+   "scene": "programs",
+   "chapter": "04 · Find your program",
+   "zoom": 1.3,
+   "overview": [
+    "g1"
+   ],
+   "_freeze_note": "6.9-10.15 s shows 'Loading programs' then search results with test-data names",
+   "freeze": [
+    [
+     6.9,
+     10.15
+    ]
+   ]
+  },
+  {
+   "name": "04_ch",
+   "card": "05_Screen_Recordings/raw/cards_c5.mp4",
+   "lines": []
+  },
+  {
+   "name": "05_tracking",
+   "scene": "tracking",
+   "chapter": "05 · Track & get help",
+   "zoom": 1.3,
+   "overview": [
+    "a1"
+   ]
+  },
+  {
+   "name": "06_support",
+   "scene": "support",
+   "chapter": "05 · Track & get help",
+   "zoom": 1.35
+  },
+  {
+   "name": "07_outro",
+   "card": "05_Screen_Recordings/raw/cards_t3_outro.mp4",
+   "lines": [
+    "o1"
+   ]
+  }
+ ],
+ "redact": [
+  {
+   "template": "01_Product_Access/redact/new_house.png",
+   "thresh": 0.8
+  },
+  {
+   "template": "01_Product_Access/redact/new_house_dim.png",
+   "thresh": 0.8
+  },
+  {
+   "template": "01_Product_Access/redact/new_house_large.png",
+   "thresh": 0.8
+  },
+  {
+   "template": "01_Product_Access/redact/nice_program.png"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "intro": [
+  [
+   "j1",
+   "Part two: let's explore your dashboard and build your profile.",
+   "[Title card chips]"
+  ]
+ ],
+ "dashboard": [
+  [
+   "d1",
+   "Once you're in, you land on your Dashboard, your home base. The portal is branded for your institute; here, it's King Saud University.",
+   "[Dashboard, expand sidebar]"
+  ],
+  [
+   "d2",
+   "The sidebar takes you to every section: Profile Setup, My Interests, Personal Preferences, AI Recommendations, Applications, and Scholarships.",
+   "[Hover sidebar items]"
+  ],
+  [
+   "d3",
+   "The Profile Completion card shows how much of your profile is done. Click Complete Now to pick up right where you left off.",
+   "[Zoom profile card]"
+  ],
+  [
+   "d4",
+   "Next to it, you can see your active applications, and how many you've submitted.",
+   "[Active applications card]"
+  ],
+  [
+   "d5",
+   "Further down, Recent Applications shows each application's latest status, while Upcoming Deadlines and the weekly calendar keep key dates in view.",
+   "[Scroll to lists + calendar]"
+  ],
+  [
+   "d7",
+   "Click View all to see every upcoming deadline on one page.",
+   "[Click Upcoming Deadlines 'View all →', /deadlines (All Deadlines) page, then back to Dashboard]"
+  ],
+  [
+   "d6",
+   "Up top, the heart opens your shortlist of saved programs, and the graduation cap shows the universities you've selected.",
+   "[Open shortlist]"
+  ]
+ ],
+ "profile": [
+  [
+   "p1",
+   "Now let's build your profile. Profile Setup is organised into six simple tabs.",
+   "[Profile page, tabs]"
+  ],
+  [
+   "p2",
+   "Personal Details covers your identity, address and contact numbers. Fill in the required fields and click Save. Saving this tab unlocks My Interests and Personal Preferences.",
+   "[Scroll form, point Save]"
+  ],
+  [
+   "p3",
+   "In Education, add each qualification: the institute, level, dates, and your grade or CGPA.",
+   "[Education tab]"
+  ],
+  [
+   "p4",
+   "Skills and Extra Curricular lets you list your skills, languages, and activities like sports, clubs or volunteering.",
+   "[Skills tab]"
+  ],
+  [
+   "p5",
+   "Add any work history in the Experience tab.",
+   "[Experience tab]"
+  ],
+  [
+   "p6",
+   "Under Documents and Tests, upload your mandatory transcripts, and add test scores such as SAT, IELTS or TOEFL.",
+   "[Documents tab]"
+  ],
+  [
+   "p7",
+   "Finally, on Financial Aid, choose Yes if you need aid, or No to skip. A complete profile means better matches.",
+   "[Financial Aid tab]"
+  ]
+ ],
+ "outro": [
+  [
+   "o3",
+   "Your profile is set! Next up, part three: finding your program.",
+   "[Up-next card]"
+  ]
+ ]
+}

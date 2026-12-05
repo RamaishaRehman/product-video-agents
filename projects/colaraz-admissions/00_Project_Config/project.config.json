@@ -80,21 +80,42 @@
     120
    ],
    "tts_dir": "08_Voiceover/onboarding"
+  },
+  "tutorial_part1": {
+   "type": "tutorial",
+   "title": "Colaraz Admissions: Student Tutorial, Part 1 of 3: Create your account",
+   "audience": "students",
+   "target_seconds": [
+    75,
+    120
+   ],
+   "scenes": "05_Screen_Recordings/scenes/tutorial.scenes.js",
+   "tts_dir": "08_Voiceover/tutorial_part1"
+  },
+  "tutorial_part2": {
+   "type": "tutorial",
+   "title": "Colaraz Admissions: Student Tutorial, Part 2 of 3: Your dashboard and profile",
+   "audience": "students",
+   "target_seconds": [
+    90,
+    120
+   ],
+   "scenes": "05_Screen_Recordings/scenes/tutorial.scenes.js",
+   "tts_dir": "08_Voiceover/tutorial_part2"
+  },
+  "tutorial_part3": {
+   "type": "tutorial",
+   "title": "Colaraz Admissions: Student Tutorial, Part 3 of 3: Find programs, track and get help",
+   "audience": "students",
+   "target_seconds": [
+    90,
+    120
+   ],
+   "scenes": "05_Screen_Recordings/scenes/tutorial.scenes.js",
+   "tts_dir": "08_Voiceover/tutorial_part3"
   }
  },
  "cards": [
-  {
-   "name": "00_intro",
-   "video": "tutorial",
-   "k": "Video tutorial",
-   "t": "Colaraz<br><em>Admissions Hub</em>",
-   "s": "From sign-up to your first application, step by step.",
-   "c": "Sign up|Build your profile|Find programs|Apply & track",
-   "lines": [
-    "i1",
-    "i2"
-   ]
-  },
   {
    "name": "c1",
    "video": "tutorial",
@@ -136,17 +157,6 @@
    "n": "05"
   },
   {
-   "name": "99_outro",
-   "video": "tutorial",
-   "k": "You're all set",
-   "t": "Start your<br><em>journey today</em>",
-   "s": "admission.colaraz.net",
-   "c": "Create account|Complete profile|Find your program|Apply",
-   "lines": [
-    "o1"
-   ]
-  },
-  {
    "name": "ob_99_cta",
    "video": "onboarding",
    "k": "Colaraz Admissions",
@@ -163,6 +173,71 @@
    "s": "",
    "stages": "Submitted|Documents|Entry Test|Interview|Offer|Accepted",
    "ms": 5600
+  },
+  {
+   "name": "t1_intro",
+   "video": "tutorial_part1",
+   "k": "Video tutorial · Part 1 of 3",
+   "t": "Colaraz<br><em>Admissions Hub</em>",
+   "s": "Create your account.",
+   "c": "Sign up|Log in|Forgot password",
+   "lines": [
+    "i1",
+    "i2"
+   ]
+  },
+  {
+   "name": "t1_outro",
+   "video": "tutorial_part1",
+   "k": "Part 1 of 3 complete",
+   "t": "Up next:<br><em>your dashboard and profile</em>",
+   "s": "Part 2 of 3",
+   "lines": [
+    "o2"
+   ]
+  },
+  {
+   "name": "t2_intro",
+   "video": "tutorial_part2",
+   "k": "Video tutorial · Part 2 of 3",
+   "t": "Colaraz<br><em>Admissions Hub</em>",
+   "s": "Your dashboard and profile.",
+   "c": "Dashboard|Sidebar|Profile Setup",
+   "lines": [
+    "j1"
+   ]
+  },
+  {
+   "name": "t2_outro",
+   "video": "tutorial_part2",
+   "k": "Part 2 of 3 complete",
+   "t": "Up next:<br><em>find programs, track and get help</em>",
+   "s": "Part 3 of 3",
+   "lines": [
+    "o3"
+   ]
+  },
+  {
+   "name": "t3_intro",
+   "video": "tutorial_part3",
+   "k": "Video tutorial · Part 3 of 3",
+   "t": "Colaraz<br><em>Admissions Hub</em>",
+   "s": "Find programs, track and get help.",
+   "c": "My Interests|Programs|Applications|Support",
+   "lines": [
+    "k1"
+   ]
+  },
+  {
+   "name": "t3_outro",
+   "video": "tutorial_part3",
+   "k": "You're all set",
+   "t": "Start your<br><em>journey today</em>",
+   "s": "admission.colaraz.net",
+   "c": "Create account|Complete profile|Find your program|Apply",
+   "lines": [
+    "o1"
+   ]
   }
  ]
 }

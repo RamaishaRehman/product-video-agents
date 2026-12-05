@@ -119,6 +119,28 @@ All 43 original ids are kept, in their original scenes and order, with on-screen
 
 Not added (not visible on the live KSU demo account, so not filmable without breaking safety rules): program priority order (in the Start Application wizard), the shortlist's 'Start Application' button (shortlist is empty), scholarship Re-run AI Matching (no scholarships published for KSU).
 
+## 1b. Student tutorial in three parts (tutorial_part1-3.json)
+
+The full tutorial (~4.6 min) is also cut into three videos under 2 minutes each, for faster production and review.
+They reuse the tutorial's scene lines, scene file and recordings unchanged; each part has its own voice folder,
+timeline and title/up-next cards. Only the opener and closer lines below are new and need script approval.
+
+| Part | Video | Scenes | Plan length |
+|---|---|---|---|
+| 1 | tutorial_part1 | intro, signup, login, outro | 1:23 |
+| 2 | tutorial_part2 | intro, dashboard, profile, outro | 1:51 |
+| 3 | tutorial_part3 | intro, interests, programs, tracking, support, outro | 1:57 |
+
+| id | Part | Narration | Cue |
+|---|---|---|---|
+| i1 | 1 | (unchanged from the full tutorial) | [Title card] |
+| i2 | 1 | In this first part, we'll create your account and log in. Let's get started. | [Title card chips] |
+| o2 | 1 | That's your account set up! In part two, we'll explore your dashboard and build your profile. | [Up-next card] |
+| j1 | 2 | Part two: let's explore your dashboard and build your profile. | [Title card chips] |
+| o3 | 2 | Your profile is set! Next up, part three: finding your program. | [Up-next card] |
+| k1 | 3 | Part three: find your program, track applications, and get help. | [Title card chips] |
+| o1 | 3 | (unchanged from the full tutorial) | [End card] |
+
 ## 2. Client onboarding (scripts/onboarding.json)
 
 Audience: admissions directors, IT and marketing leads. Sources: the client's release notes and QA flow summary, a masked crawl of the live portal. No statistics, prices or customer names; King Saud University appears only as the demo tenant.

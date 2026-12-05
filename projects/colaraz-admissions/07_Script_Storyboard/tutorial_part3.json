@@ -1,0 +1,104 @@
+{
+ "intro": [
+  [
+   "k1",
+   "Part three: find your program, track applications, and get help.",
+   "[Title card chips]"
+  ]
+ ],
+ "interests": [
+  [
+   "n1",
+   "Next, open My Interests and answer two quick questions so we can tailor your search.",
+   "[Interests page]"
+  ],
+  [
+   "n2",
+   "Pick the degree level you're aiming for,",
+   "[Click Bachelor's]"
+  ],
+  [
+   "n3",
+   "then choose up to three fields of study. Click Save Interests, and they'll be applied automatically whenever you browse programs.",
+   "[Toggle fields, point Save]"
+  ]
+ ],
+ "programs": [
+  [
+   "g1",
+   "Personal Preferences is where you explore the full program catalog.",
+   "[Programs page]"
+  ],
+  [
+   "g2",
+   "Search by program, university or field, and narrow things down with filters.",
+   "[Type in search]"
+  ],
+  [
+   "g3",
+   "Every card shows the tuition fee, degree level, intake, deadline and duration at a glance.",
+   "[Zoom program card]"
+  ],
+  [
+   "g4",
+   "Tap the heart to shortlist a program for later.",
+   "[Point heart]"
+  ],
+  [
+   "g5",
+   "Click View Program for the full overview.",
+   "[Click View Program]"
+  ],
+  [
+   "g6",
+   "Here you'll find the application fee, key dates, location, and the admission requirements, such as recommendations and a written essay.",
+   "[Scroll details]"
+  ],
+  [
+   "g7",
+   "When you're ready, click Select to add the program to your selected universities, then Apply Now to start your application.",
+   "[Point Select / Apply Now]"
+  ]
+ ],
+ "tracking": [
+  [
+   "a1",
+   "AI Recommendations ranks programs around your profile, interests and career goals. Complete your profile to unlock your picks, then re-run matching anytime.",
+   "[AI Recommendations]"
+  ],
+  [
+   "a2",
+   "In Applications, filter by In Progress, Accepted or Rejected, and follow each through six stages.",
+   "[Applications]"
+  ],
+  [
+   "a3",
+   "And Scholarships shows the funding matched to your profile, as soon as your institute makes scholarships available.",
+   "[Scholarships]"
+  ]
+ ],
+ "support": [
+  [
+   "h1",
+   "Stuck at any point? Click the chat button in the bottom right corner to open the Support Agent.",
+   "[Open chat]"
+  ],
+  [
+   "h2",
+   "Type your question, for example, where do I upload my documents, and press Enter.",
+   "[Type question]"
+  ],
+  [
+   "h3",
+   "The agent points you to the right section, and if something isn't working, just describe the problem to create a support ticket.",
+   "[Point at send / ticket hint]"
+  ]
+ ],
+ "outro": [
+  [
+   "o1",
+   "And that's it! Create your account, complete your profile, find your program, and apply, all with Colaraz Admissions. Good luck!",
+   "[End card]"
+  ]
+ ]
+}
