@@ -8,14 +8,14 @@ A Claude Code pipeline that turns **any live web product** into finished, client
 | `tutorial` | end users learning a role | ~4-5 min | step by step, one action per line, chapters |
 | `onboarding` | new customers or teams adopting it | ~90-120 s | benefits-led tour, CTA |
 
-It films the **real product** (never mock-ups) with a privacy mask that swaps the test account's identity for a demo persona. It narrates with **ElevenLabs** and edits branded 1080p videos with captions, chapter cards, music, zoom-follow and a CTA end card. Optionally it prepares editable Canva drafts. The process follows [`MASTER_VIDEO_PRODUCTION_SOP.md`](MASTER_VIDEO_PRODUCTION_SOP.md): **12 fixed stages, six agents, five human approval gates**. Only the project inputs change between productions.
+It films the **real product** (never mock-ups) with a privacy mask that swaps the test account's identity for a demo persona. It narrates with a free **AI voice** (edge-tts neural voices, no API key) and edits branded 1080p videos with captions, chapter cards, music, zoom-follow and a CTA end card. Optionally it prepares editable Canva drafts. The process follows [`MASTER_VIDEO_PRODUCTION_SOP.md`](MASTER_VIDEO_PRODUCTION_SOP.md): **12 fixed stages, six agents, five human approval gates**. Only the project inputs change between productions.
 
 ## How it works
 ```
 01 init -> 02 inputs -> 03 explore -> 04 feature inventory  [GATE 1: inventory]
         -> 05 screen recording                              [GATE 2: recording]
         -> 06 concept + storyboard + script                 [GATE 3: script]
-        -> 08 ElevenLabs voiceover                          [GATE 4: voiceover]
+        -> 08 AI voiceover                                  [GATE 4: voiceover]
         -> 09 edit -> 10 QA                                 [GATE 5: final]
         -> 11 export + verify -> 12 archive
 ```
@@ -26,7 +26,7 @@ It films the **real product** (never mock-ups) with a privacy mask that swaps th
 | 2 Product exploration | `product-explorer` | read-only exploration, feature inventory, workflows, shot list |
 | 3 Browser automation | `recorder` | Playwright scenes at 1080p30, never-click guard, branded cards |
 | 4 Scriptwriting | `script-writer` | concept, storyboard, narration per video type and audience |
-| 5 Voiceover and editing | `voiceover`, `editor` | ElevenLabs narration; master MP4, captions, stems, clips |
+| 5 Voiceover and editing | `voiceover`, `editor` | AI-voice narration; master MP4, captions, stems, clips |
 | 6 Quality assurance | `reviewer` | automated media checks + frame review, export verification |
 
 The approval gates are enforced in code: recording refuses to start before the inventory is approved, voice before the script, rendering before the voice, and export before the final approval.
@@ -35,7 +35,7 @@ The approval gates are enforced in code: recording refuses to start before the i
 - Windows 10/11 or macOS (Linux works with a Chrome path change)
 - Node.js 18+, Python 3.12+, Google Chrome
 - Claude Code (for the agents; every tool also runs on its own)
-- An ElevenLabs account and API key (edge-tts is built in for draft voices)
+- An internet connection for the AI voice (edge-tts; no account or key)
 - About 2 GB of free disk space for dependencies and media
 
 ffmpeg comes with the `imageio-ffmpeg` Python package; nothing else to install.
@@ -44,13 +44,6 @@ ffmpeg comes with the `imageio-ffmpeg` Python package; nothing else to install.
 ```bash
 npm install
 pip install -r requirements.txt
-```
-Set the ElevenLabs key as an environment variable (or put `ELEVENLABS_API_KEY=...` in a `.env` file in the repo root; it is gitignored):
-```powershell
-setx ELEVENLABS_API_KEY "<your key>"          # Windows (new terminals)
-```
-```bash
-export ELEVENLABS_API_KEY="<your key>"        # macOS / Linux
 ```
 
 ## Start a production
@@ -66,7 +59,7 @@ python tools/project.py check      # what is still missing (tools, access, mask,
 python tools/project.py status     # stages, gates, blockers, deliverables
 ```
 Then fill in, inside `projects/<slug>/`:
-1. `00_Project_Config/project.config.json`: brief (audience, objective, message, CTA), `product_url`, `brand`, `voice` (approved ElevenLabs `voice_id`; `python voice/tts.py --list-voices`), `videos`, `cards`, `safety.never_click`.
+1. `00_Project_Config/project.config.json`: brief (audience, objective, message, CTA), `product_url`, `brand`, `voice` (any AI voice as `edge_voice`; `python voice/tts.py --list-voices --lang en`), `videos`, `cards`, `safety.never_click`.
 2. `00_Project_Config/INPUTS_CHECKLIST.md`: the SOP input package.
 3. `01_Product_Access/ACCESS.md` (no passwords) and `mask.config.json`: copy `mask.config.example.json` and replace every `REAL_*` with the strings that identify the test account on screen. Live exploration and recording refuse to run without it. It is gitignored. **Never commit it.**
 4. `02_Branding_Assets/`: logo and font.
@@ -131,5 +124,5 @@ These are built into the agents and the code. Keep them when you adapt the pipel
 - **Never invent functionality.** Every scripted claim maps to a feature seen in the product.
 - **Stop on error, one take per scene.** No retry loops against a production product.
 - **Privacy mask always on.** Every shot is checked for `leak_patterns`; any `IDENTITY LEAK` discards the take, and the explorer withholds the page text and screenshot.
-- **No personal data or secrets in git.** Masks, media, screenshots and source docs are gitignored; the ElevenLabs key lives only in the environment. Before pushing, grep the repo for the strings in your mask configs.
+- **No personal data or secrets in git.** Masks, media, screenshots and source docs are gitignored; no voice API key is needed. Before pushing, grep the repo for the strings in your mask configs.
 - **Human approval gates** cannot be skipped: only the owner approves.

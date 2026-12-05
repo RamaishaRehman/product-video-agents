@@ -1,0 +1,3 @@
+{
+ "_readme": "shot id -> seconds the recorder holds the shot before the voice exists (written with SHOTLIST.md; line ids reuse these ids)"
+}

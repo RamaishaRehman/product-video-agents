@@ -1,0 +1,75 @@
+{
+ "_readme": [
+  "Copy to mask.config.json in this folder (gitignored) and replace every REAL_* placeholder with the real identity strings shown",
+  "on screen in the signed-in test account (name, email, phone, organisation, address...). NEVER commit the real file.",
+  "persona: the demo identity shown instead. text: regex replacements on every visible text node (JS regex source + flags).",
+  "values: exact input.value -> display value (display only). initials: avatar initials -> persona initials.",
+  "placeholder_names: default names the product shows before data loads (mapped to the persona).",
+  "leak_patterns: regex sources that must never be visible; recording prints IDENTITY LEAK and exploration withholds the screenshot.",
+  "test_data_patterns: test records in the live product that scenes must not frame.",
+  "hide_text_patterns / hide_buttons: KNOWN, non-actionable backend noise to hide (display only); list each one in DISCREPANCIES.md.",
+  "error_patterns: extra visible text that stops a scene (added to the built-in error list)."
+ ],
+ "persona": {
+  "full_name": "Alex Morgan",
+  "first_name": "Alex",
+  "last_name": "Morgan",
+  "initials": "AM",
+  "email": "alex.morgan@example.com",
+  "phone": "5550100",
+  "organisation": "Example Organisation",
+  "job_title": "Operations Lead",
+  "city": "Springfield",
+  "demo_password": "DemoPass@2026"
+ },
+ "text": [
+  {
+   "pattern": "REAL_FULL_NAME",
+   "flags": "gi",
+   "replace": "Alex Morgan"
+  },
+  {
+   "pattern": "\\bREAL_FIRST_NAME\\b",
+   "flags": "g",
+   "replace": "Alex"
+  },
+  {
+   "pattern": "\\bREAL_LAST_NAME\\b",
+   "flags": "gi",
+   "replace": "Morgan"
+  },
+  {
+   "pattern": "real\\.email@example\\.invalid",
+   "flags": "gi",
+   "replace": "alex.morgan@example.com"
+  },
+  {
+   "pattern": "REAL_PHONE_DIGITS",
+   "flags": "g",
+   "replace": "5550100"
+  }
+ ],
+ "values": {
+  "real.email@example.invalid": "alex.morgan@example.com",
+  "REAL_PHONE_DIGITS": "5550100"
+ },
+ "initials": {
+  "RN": "AM"
+ },
+ "placeholder_names": [
+  "User"
+ ],
+ "leak_patterns": [
+  "REAL_FIRST_NAME",
+  "REAL_LAST_NAME",
+  "example\\.invalid",
+  "REAL_PHONE_DIGITS"
+ ],
+ "test_data_patterns": [
+  "\\btest\\b record",
+  "TEST_RECORD_NAME"
+ ],
+ "hide_text_patterns": [],
+ "hide_buttons": [],
+ "error_patterns": []
+}

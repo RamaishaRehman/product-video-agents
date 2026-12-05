@@ -1,0 +1,51 @@
+# dependencies / caches
+node_modules/
+__pycache__/
+*.pyc
+
+# secrets and local overrides
+.env
+.env.*
+config/*.config.json
+
+# active-project pointer (per machine)
+projects/.active
+
+# per project: privacy mask, redact templates and source docs (may contain real or confidential data)
+projects/*/01_Product_Access/mask.config.json
+projects/*/01_Product_Access/redact/
+projects/*/03_Feature_Inventory/inputs/
+
+# per project: generated media and working folders (archive them privately, never in git)
+projects/*/03_Feature_Inventory/exploration.json
+projects/*/05_Screen_Recordings/raw/
+projects/*/05_Screen_Recordings/record/
+projects/*/05_Screen_Recordings/recordings.json
+projects/*/06_Screenshots/
+projects/*/08_Voiceover/
+projects/*/09_Video_Editing/out/
+projects/*/09_Video_Editing/canva/
+projects/*/10_Final_Exports/*
+!projects/*/10_Final_Exports/EXPORT_LOG.md
+!projects/*/10_Final_Exports/ARCHIVE_MANIFEST.json
+projects/*/11_QA_Reports/errors/
+projects/*/11_QA_Reports/frames/
+projects/*_archive_*.zip
+
+# browser profiles and session state
+profile*/
+state.json
+
+# generated helpers
+prompter/index.html
+canva/upload_log.jsonl
+
+# media anywhere else
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+!assets/**/*.mp3
+!assets/**/*.wav
+!assets/**/*.mp4

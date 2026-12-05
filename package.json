@@ -1,0 +1,24 @@
+{
+  "name": "product-video-agents",
+  "version": "1.0.0",
+  "description": "Product-agnostic six-agent pipeline (SOP: explore, record, script, voice, edit, QA) that produces demo, tutorial and onboarding videos of any web product.",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "check": "node recorder/rec-lib.js",
+    "status": "python tools/project.py status",
+    "preflight": "python tools/project.py check",
+    "explore": "node recorder/explore.js",
+    "explore:public": "node recorder/explore.js --public",
+    "rec": "node recorder/rec-scenes.js",
+    "rec:cards": "node recorder/rec-cards.js",
+    "mask": "node recorder/mask-keeper.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}

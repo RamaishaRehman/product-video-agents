@@ -1,0 +1,87 @@
+{
+ "_readme": "One production = one product + role + audience. Fill every field before Stage 03. Paths are relative to this project folder. Never put passwords, API keys or personal data in this file.",
+ "project": {
+  "slug": "_template",
+  "company": "",
+  "product": "",
+  "role": "",
+  "audience": "",
+  "objective": "",
+  "main_message": "",
+  "call_to_action": "",
+  "language": "en",
+  "voice_style": "warm, clear, confident; explains, never hypes",
+  "feature_list": "03_Feature_Inventory/inputs/ (approved feature PDF; not committed)",
+  "format": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "container": "mp4"
+  }
+ },
+ "product_url": "",
+ "portal_match": "",
+ "cdp_port": 9333,
+ "chrome_path": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+ "_chrome_path_macos": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+ "viewport": {
+  "width": 1920,
+  "height": 1080
+ },
+ "brand": {
+  "name": "",
+  "logo": "02_Branding_Assets/logo.png",
+  "font": "02_Branding_Assets/fonts/brand.ttf",
+  "font_css": "Outfit",
+  "primary": "#9CC145",
+  "dark": "#2E2728",
+  "accent": "#E6F6C4",
+  "text": "#FFFFFF",
+  "_note": "font falls back to assets/fonts/Outfit-VF.ttf if the file is missing"
+ },
+ "safety": {
+  "never_click": [],
+  "_note": "product-specific labels added to the built-in never-click list (Save, Submit, Delete, Logout, Pay, Send, ...)"
+ },
+ "explore": {
+  "routes": [],
+  "skip": [],
+  "_note": "routes to explore (empty = crawl same-site links from the signed-in tab); skip = extra regexes never visited"
+ },
+ "voice": {
+  "edge_voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+2%",
+  "_note": "any AI voice from python voice/tts.py --list-voices; keep the same voice for every video of the company"
+ },
+ "respell": {},
+ "videos": {
+  "demo": {
+   "type": "demo",
+   "title": "Product demo",
+   "audience": "decision-makers evaluating the product",
+   "target_seconds": [
+    120,
+    180
+   ]
+  }
+ },
+ "cards": [
+  {
+   "name": "00_intro",
+   "video": "demo",
+   "k": "Product demo",
+   "t": "Product<br><em>Name</em>",
+   "s": "One-line promise of the product.",
+   "c": "Benefit 1|Benefit 2|Benefit 3"
+  },
+  {
+   "name": "99_cta",
+   "video": "demo",
+   "k": "Next step",
+   "t": "Call to<br><em>action</em>",
+   "s": "https://example.com",
+   "c": "Book a demo|Start a pilot",
+   "ms": 4500
+  }
+ ]
+}

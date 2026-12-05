@@ -1,0 +1,6 @@
+edge-tts
+imageio-ffmpeg
+numpy
+opencv-python
+pillow
+requests

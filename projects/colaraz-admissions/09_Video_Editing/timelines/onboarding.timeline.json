@@ -1,0 +1,49 @@
+{
+ "video": "onboarding",
+ "fps": 30,
+ "xfade": 0.4,
+ "lead": 0.3,
+ "tail": 0.35,
+ "line_gap": 0.15,
+ "caption_chars": 60,
+ "voice_rms_db": -18,
+ "loudnorm": -16,
+ "music": {"gain_db": -24, "seed": 11, "chord_len": 8.0, "fade_in": 1.5, "fade_out": 3.5},
+ "segment_overlays": false,
+ "card_dur": 2.2,
+ "_note": "Built from the final TUTORIAL recordings (user decision 2026-11-30). Each segment = windows of tutorial footage (hard cuts), slow push <= 1.25x per window, no cursor follow. A window with 'line' lasts that line's voice (+lead/gap/tail); others use in/out. Test-data names are blurred by 'redact' (template PNGs live in 01_Product_Access/redact/, gitignored; missing templates are skipped with a warning).",
+ "redact": [{"template": "01_Product_Access/redact/new_house.png", "thresh": 0.8}, {"template": "01_Product_Access/redact/new_house_dim.png", "thresh": 0.8},
+            {"template": "01_Product_Access/redact/new_house_large.png", "thresh": 0.8}, {"template": "01_Product_Access/redact/nice_program.png"}],
+ "segments": [
+  {"name": "01_hook", "scene": "hook", "windows": [
+    {"src": "05_Screen_Recordings/raw/04_dashboard.mp4", "in": 0.3, "out": 4.2, "zoom": [1.0, 1.1], "focus": [960, 400]},
+    {"src": "05_Screen_Recordings/raw/04_dashboard.mp4", "in": 23.0, "out": 26.8, "zoom": [1.1, 1.25], "focus": [640, 240]},
+    {"src": "05_Screen_Recordings/raw/04_dashboard.mp4", "in": 5.0, "line": "ob2", "zoom": [1.05, 1.25], "focus": [220, 120]}]},
+  {"name": "02_problem", "scene": "problem", "windows": [
+    {"src": "05_Screen_Recordings/raw/04_dashboard.mp4", "in": 33.4, "out": 39.3, "zoom": [1.0, 1.2], "focus": [1450, 420]},
+    {"src": "05_Screen_Recordings/raw/05_profile.mp4", "in": 14.0, "out": 16.9, "zoom": [1.0, 1.1], "focus": [960, 540]},
+    {"src": "05_Screen_Recordings/raw/ob_problem_login.mp4", "in": 0.0, "line": "ob4", "zoom": [1.0, 1.15], "focus": [1600, 900]}]},
+  {"name": "03_portal", "scene": "portal", "chapter": "Your branded portal", "windows": [
+    {"src": "05_Screen_Recordings/raw/04_dashboard.mp4", "in": 11.0, "line": "ob5", "zoom": [1.15, 1.25], "focus": [200, 300]},
+    {"src": "05_Screen_Recordings/raw/ob_problem_login.mp4", "in": 7.0, "out": 11.6, "zoom": [1.1, 1.2], "focus": [1600, 790]},
+    {"src": "05_Screen_Recordings/raw/04_dashboard.mp4", "in": 27.6, "out": 33.89, "zoom": [1.0, 1.1], "focus": [900, 300]}]},
+  {"name": "04_profile", "scene": "profile", "chapter": "Guided student profiles", "windows": [
+    {"src": "05_Screen_Recordings/raw/05_profile.mp4", "in": 0.5, "out": 8.4, "zoom": [1.1, 1.2], "focus": [620, 200]},
+    {"src": "05_Screen_Recordings/raw/05_profile.mp4", "in": 42.2, "out": 44.47, "zoom": [1.1, 1.1], "focus": [800, 400]},
+    {"src": "05_Screen_Recordings/raw/05_profile.mp4", "in": 55.0, "line": "ob8", "zoom": [1.1, 1.25], "focus": [500, 60]}]},
+  {"name": "05_matching", "scene": "matching", "chapter": "AI program matching", "windows": [
+    {"src": "05_Screen_Recordings/raw/06_interests.mp4", "in": 1.0, "line": "ob9", "zoom": [1.05, 1.2], "focus": [900, 450]},
+    {"src": "05_Screen_Recordings/raw/07_programs.mp4", "in": 11.3, "out": 14.5, "zoom": [1.0, 1.1], "focus": [960, 500]},
+    {"src": "05_Screen_Recordings/raw/07_programs.mp4", "in": 23.2, "out": 26.39, "zoom": [1.1, 1.2], "focus": [800, 350]},
+    {"src": "05_Screen_Recordings/raw/08_tracking.mp4", "in": 1.0, "line": "ob11", "zoom": [1.0, 1.15], "focus": [960, 250]}]},
+  {"name": "06_applications", "scene": "applications", "chapter": "6-stage application tracking", "windows": [
+    {"src": "05_Screen_Recordings/raw/08_tracking.mp4", "in": 12.6, "line": "ob12", "zoom": [1.0, 1.1], "focus": [700, 200]},
+    {"src": "05_Screen_Recordings/raw/04_dashboard.mp4", "in": 39.3, "line": "ob13", "zoom": [1.1, 1.25], "focus": [1400, 650]}],
+   "overlays": [{"type": "stages", "title": "Application stages", "line": "ob12", "y": 560, "hold": 1.0,
+                 "labels": ["Submitted", "Documents", "Entry Test", "Interview", "Offer", "Accepted"]}]},
+  {"name": "07_support", "scene": "support", "chapter": "Support built in", "windows": [
+    {"src": "05_Screen_Recordings/raw/09_support.mp4", "in": 3.8, "line": "ob14", "zoom": [1.05, 1.2], "focus": [1600, 800]}]},
+  {"name": "08_cta", "card": "05_Screen_Recordings/raw/cards_ob_99_cta.mp4", "scene": "cta", "line_start": 0.3,
+   "_note": "branded end card per script; 05_Screen_Recordings/raw/ob_cta.mp4 (login hero) is available via {\"scene\":\"cta\",\"src\":\"05_Screen_Recordings/05_Screen_Recordings/raw/ob_cta.mp4\",\"zoom\":1.0}"}
+ ]
+}

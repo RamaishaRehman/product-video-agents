@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Recording Prompter</title>
+<style>
+  :root{--lime:#9CC145;--ink:#2E2728}
+  body{margin:0;font-family:Segoe UI,system-ui,sans-serif;background:#1f1b1c;color:#f4f4f4}
+  header{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:14px 18px;background:var(--ink);border-bottom:3px solid var(--lime)}
+  header b{color:var(--lime);font-size:18px;margin-right:8px}
+  select,button,input{font:inherit;font-size:15px;padding:7px 12px;border-radius:8px;border:1px solid #555;background:#3a3334;color:#fff}
+  button.go{background:var(--lime);color:var(--ink);border:none;font-weight:700}
+  main{padding:18px;max-width:1100px}
+  #now{background:#2b2526;border:2px solid var(--lime);border-radius:14px;padding:18px 22px;margin-bottom:16px;min-height:120px}
+  #now .act{color:var(--lime);font-size:26px;font-weight:700}
+  #now .txt{font-size:20px;margin-top:8px;opacity:.9}
+  #now .bar{height:6px;background:#444;border-radius:3px;margin-top:14px;overflow:hidden}#now .bar i{display:block;height:100%;width:0;background:var(--lime)}
+  #big{font-size:72px;font-weight:800;color:var(--lime);text-align:center}
+  ol{padding-left:22px}li{margin:6px 0;opacity:.6}li.cur{opacity:1;font-weight:600}li.done{opacity:.35}
+  li small{color:var(--lime)}
+  .tip{opacity:.7;font-size:14px;margin-top:10px}
+</style></head><body>
+<header><b>Recording prompter</b>
+  <select id="vid"></select><select id="scene"></select>
+  <label>Gap after each line <input id="gap" type="number" value="1.2" step="0.1" min="0" style="width:70px"> s</label>
+  <button class="go" id="start">▶ Start scene</button><button id="pause">❚❚ Pause (Space)</button><button id="stop">■ Stop</button>
+</header>
+<main>
+  <div id="now"><div id="big"></div><div class="act">Pick a video and scene, start your screen recording, then press Start.</div><div class="txt"></div><div class="bar"><i></i></div></div>
+  <ol id="list"></ol>
+  <p class="tip">Order: 1) start screen recording of the Chrome window (Win+Alt+R) · 2) press Start here · 3) switch to Chrome during the countdown · 4) do each <b>green action</b> while its line plays · 5) stop recording after the last line. The beep at the start lets the editor sync automatically.</p>
+</main>
+<script>
+const DATA=/*DATA*/null;
+const $=id=>document.getElementById(id);let run=null;
+Object.keys(DATA).forEach(v=>$('vid').add(new Option(v,v)));
+const fillScenes=()=>{$('scene').innerHTML='';Object.keys(DATA[$('vid').value]).forEach(s=>$('scene').add(new Option(s+' ('+DATA[$('vid').value][s].length+' lines)',s)));show();};
+const lines=()=>DATA[$('vid').value][$('scene').value];
+function show(cur=-1){$('list').innerHTML=lines().map((l,i)=>`<li class="${i===cur?'cur':i<cur?'done':''}"><small>[${l.id} · ${l.dur.toFixed(1)}s] ${l.act}</small><br>${l.text}</li>`).join('');}
+$('vid').onchange=fillScenes;$('scene').onchange=()=>show();
+const sleep=ms=>new Promise(r=>{const t0=Date.now();const tick=()=>{if(run&&run.stop)return r();if(run&&run.paused){setTimeout(tick,100);return;}Date.now()-t0>=ms?r():setTimeout(tick,30)};tick();});
+function beep(){const a=new AudioContext(),o=a.createOscillator(),g=a.createGain();o.frequency.value=1000;g.gain.value=.25;o.connect(g).connect(a.destination);o.start();o.stop(a.currentTime+.35);}
+async function play(l){return new Promise(res=>{const a=new Audio(l.src);run.audio=a;const bar=document.querySelector('#now .bar i');a.ontimeupdate=()=>bar.style.width=(100*a.currentTime/(a.duration||l.dur))+'%';a.onended=res;a.onerror=res;a.play().catch(res);});}
+$('start').onclick=async()=>{if(run)return;run={};const L=lines();
+  for(const n of [3,2,1]){$('big').textContent=n;document.querySelector('#now .act').textContent='Switch to Chrome now';await sleep(1000);if(run.stop)break;}
+  if(!run.stop){$('big').textContent='●';beep();await sleep(1500);}
+  for(let i=0;i<L.length&&!run.stop;i++){show(i);$('big').textContent=(i+1)+'/'+L.length;document.querySelector('#now .act').textContent=L[i].act;document.querySelector('#now .txt').textContent=L[i].text;
+    while(run.paused&&!run.stop)await sleep(100);await play(L[i]);await sleep(1000*parseFloat($('gap').value||0));}
+  $('big').textContent=run.stop?'Stopped':'Done ✓';document.querySelector('#now .act').textContent='Stop your screen recording.';show(L.length);run=null;};
+$('pause').onclick=()=>{if(!run)return;run.paused=!run.paused;if(run.audio)run.paused?run.audio.pause():run.audio.play();$('pause').textContent=run.paused?'▶ Resume (Space)':'❚❚ Pause (Space)';};
+$('stop').onclick=()=>{if(run){run.stop=true;if(run.audio)run.audio.pause();}};
+document.addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();$('pause').click();}});
+fillScenes();
+</script></body></html>

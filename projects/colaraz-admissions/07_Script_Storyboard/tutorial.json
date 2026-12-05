@@ -1,0 +1,66 @@
+{
+ "intro": [
+  ["i1", "Welcome to Colaraz Admissions: your all-in-one hub for finding the right program, building your profile, and tracking every application.", "[Title card]"],
+  ["i2", "In this tutorial, we'll go from creating your account to browsing programs and getting help. Let's get started.", "[Title card chips]"]
+ ],
+ "signup": [
+  ["s1", "Head to admission dot colaraz dot net. If you're new here, click Sign Up at the bottom of the login page.", "[Login page, click Sign Up]"],
+  ["s2", "The signup form needs just a few details. Enter your first and last name exactly as they appear on your official documents.", "[Type Sarah / Ahmed]"],
+  ["s3", "Next, choose your country code and enter your mobile number.", "[Open +92 picker, type phone]"],
+  ["s4", "Then add your email address. This is where your verification link will be sent.", "[Type email]"],
+  ["s5", "Don't have an email yet? Tick, I don't have an email address, and you can add one later.", "[Point at checkbox]"],
+  ["s6", "Create a password with at least eight characters, and confirm it. Use the eye icon to double-check what you typed.", "[Type passwords, click eye]"],
+  ["s7", "Complete the captcha, then click Signup.", "[Point at captcha, Signup]"],
+  ["s8", "Prefer one click? You can also sign up with your Google or Facebook account.", "[Point at Google / Facebook]"]
+ ],
+ "login": [
+  ["l1", "Coming back later? Simply log in with your email address and password.", "[Type email + password]"],
+  ["l2", "Tick Remember me to stay signed in on your own computer.", "[Click Remember me]"],
+  ["l3", "And if you ever forget your password, click Forgot Password. We'll email you a secure reset link that's valid for ten minutes.", "[Forgot Password page]"]
+ ],
+ "dashboard": [
+  ["d1", "Once you're in, you land on your Dashboard, your home base. The portal is branded for your institute; here, it's King Saud University.", "[Dashboard, expand sidebar]"],
+  ["d2", "The sidebar takes you to every section: Profile Setup, My Interests, Personal Preferences, AI Recommendations, Applications, and Scholarships.", "[Hover sidebar items]"],
+  ["d3", "The Profile Completion card shows how much of your profile is done. Click Complete Now to pick up right where you left off.", "[Zoom profile card]"],
+  ["d4", "Next to it, you can see your active applications, and how many you've submitted.", "[Active applications card]"],
+  ["d5", "Further down, Recent Applications shows each application's latest status, while Upcoming Deadlines and the weekly calendar keep key dates in view.", "[Scroll to lists + calendar]"],
+  ["d7", "Click View all to see every upcoming deadline on one page.", "[Click Upcoming Deadlines 'View all →', /deadlines (All Deadlines) page, then back to Dashboard]"],
+  ["d6", "Up top, the heart opens your shortlist of saved programs, and the graduation cap shows the universities you've selected.", "[Open shortlist]"]
+ ],
+ "profile": [
+  ["p1", "Now let's build your profile. Profile Setup is organised into six simple tabs.", "[Profile page, tabs]"],
+  ["p2", "Personal Details covers your identity, address and contact numbers. Fill in the required fields and click Save. Saving this tab unlocks My Interests and Personal Preferences.", "[Scroll form, point Save]"],
+  ["p3", "In Education, add each qualification: the institute, level, dates, and your grade or CGPA.", "[Education tab]"],
+  ["p4", "Skills and Extra Curricular lets you list your skills, languages, and activities like sports, clubs or volunteering.", "[Skills tab]"],
+  ["p5", "Add any work history in the Experience tab.", "[Experience tab]"],
+  ["p6", "Under Documents and Tests, upload your mandatory transcripts, and add test scores such as SAT, IELTS or TOEFL.", "[Documents tab]"],
+  ["p7", "Finally, on Financial Aid, choose Yes if you need aid, or No to skip. A complete profile means better matches.", "[Financial Aid tab]"]
+ ],
+ "interests": [
+  ["n1", "Next, open My Interests and answer two quick questions so we can tailor your search.", "[Interests page]"],
+  ["n2", "Pick the degree level you're aiming for,", "[Click Bachelor's]"],
+  ["n3", "then choose up to three fields of study. Click Save Interests, and they'll be applied automatically whenever you browse programs.", "[Toggle fields, point Save]"]
+ ],
+ "programs": [
+  ["g1", "Personal Preferences is where you explore the full program catalog.", "[Programs page]"],
+  ["g2", "Search by program, university or field, and narrow things down with filters.", "[Type in search]"],
+  ["g3", "Every card shows the tuition fee, degree level, intake, deadline and duration at a glance.", "[Zoom program card]"],
+  ["g4", "Tap the heart to shortlist a program for later.", "[Point heart]"],
+  ["g5", "Click View Program for the full overview.", "[Click View Program]"],
+  ["g6", "Here you'll find the application fee, key dates, location, and the admission requirements, such as recommendations and a written essay.", "[Scroll details]"],
+  ["g7", "When you're ready, click Select to add the program to your selected universities, then Apply Now to start your application.", "[Point Select / Apply Now]"]
+ ],
+ "tracking": [
+  ["a1", "AI Recommendations ranks programs around your profile, interests and career goals. Complete your profile to unlock your picks, then re-run matching anytime.", "[AI Recommendations]"],
+  ["a2", "In Applications, filter by In Progress, Accepted or Rejected, and follow each through six stages.", "[Applications]"],
+  ["a3", "And Scholarships shows the funding matched to your profile, as soon as your institute makes scholarships available.", "[Scholarships]"]
+ ],
+ "support": [
+  ["h1", "Stuck at any point? Click the chat button in the bottom right corner to open the Support Agent.", "[Open chat]"],
+  ["h2", "Type your question, for example, where do I upload my documents, and press Enter.", "[Type question]"],
+  ["h3", "The agent points you to the right section, and if something isn't working, just describe the problem to create a support ticket.", "[Point at send / ticket hint]"]
+ ],
+ "outro": [
+  ["o1", "And that's it! Create your account, complete your profile, find your program, and apply, all with Colaraz Admissions. Good luck!", "[End card]"]
+ ]
+}

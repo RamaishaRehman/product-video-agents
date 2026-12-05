@@ -1,0 +1,48 @@
+{
+ "video": "example",
+ "_readme": "Written by the editor agent. Paths are relative to the project folder; script and voice folder come from the project config. See editor/render.py --help and the pilot project's timelines for every option (windows, zoom, focus, freeze, drop, tighten, overlays, redact).",
+ "fps": 30,
+ "xfade": 0.4,
+ "lead": 0.5,
+ "tail": 0.5,
+ "line_gap": 0.25,
+ "follow": 3.2,
+ "tighten": {
+  "max_gap": 0.6,
+  "max_speed": 4.0
+ },
+ "card_dur": 2.2,
+ "drop": [],
+ "caption_chars": 60,
+ "voice_rms_db": -18,
+ "loudnorm": -16,
+ "music": {
+  "gain_db": -24,
+  "seed": 7,
+  "chord_len": 8.0,
+  "fade_in": 2.5,
+  "fade_out": 4.0
+ },
+ "segment_overlays": false,
+ "defaults": {
+  "zoom": 1.3
+ },
+ "segments": [
+  {
+   "name": "00_intro",
+   "card": "05_Screen_Recordings/raw/cards_00_intro.mp4",
+   "scene": "intro"
+  },
+  {
+   "name": "01_overview",
+   "scene": "overview",
+   "chapter": "01 · Overview"
+  },
+  {
+   "name": "99_cta",
+   "card": "05_Screen_Recordings/raw/cards_99_cta.mp4",
+   "scene": "cta",
+   "line_start": 0.3
+  }
+ ]
+}

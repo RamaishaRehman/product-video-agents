@@ -1,0 +1,168 @@
+{
+ "_readme": "Pilot project (SOP section 9). Paths are relative to this project folder. Never put passwords or personal data here.",
+ "project": {
+  "slug": "colaraz-admissions",
+  "company": "Colaraz",
+  "product": "Colaraz Admissions (AdmissionsHub)",
+  "role": "Student",
+  "audience": "Students applying to a university (tutorial); admissions teams and university decision-makers (onboarding)",
+  "objective": "Show students how to use the portal end to end, and show institutes the value of adopting it",
+  "main_message": "One branded portal for the whole admissions journey, from sign-up to decision",
+  "call_to_action": "Partner with Colaraz",
+  "language": "en",
+  "voice_style": "warm, clear, confident; never salesy",
+  "feature_list": "03_Feature_Inventory/inputs/ (approved feature PDF, not committed)",
+  "format": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "container": "mp4"
+  }
+ },
+ "product_url": "https://admission.colaraz.net",
+ "portal_match": "admission.colaraz.net",
+ "cdp_port": 9333,
+ "chrome_path": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+ "_chrome_path_macos": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+ "python": "python",
+ "tenant_name": "King Saud University",
+ "tenant_short": "KSU",
+ "signup_country_code": "+92",
+ "viewport": {
+  "width": 1920,
+  "height": 1080
+ },
+ "brand": {
+  "name": "Colaraz Admissions",
+  "logo": "02_Branding_Assets/logo.png",
+  "font_css": "Outfit",
+  "primary": "#9CC145",
+  "dark": "#2E2728",
+  "accent": "#E6F6C4",
+  "text": "#FFFFFF"
+ },
+ "safety": {
+  "never_click": [
+   "Select",
+   "Save interests",
+   "Save Personal Details",
+   "Add education",
+   "Add Skill",
+   "Add Language",
+   "Add activity",
+   "Add experience",
+   "Add Test Score",
+   "Visit Website"
+  ]
+ },
+ "voice": {
+  "edge_voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+2%"
+ },
+ "respell": {},
+ "videos": {
+  "tutorial": {
+   "type": "tutorial",
+   "title": "Colaraz Admissions: Student Tutorial",
+   "audience": "students",
+   "target_seconds": [
+    240,
+    300
+   ],
+   "tts_dir": "08_Voiceover/tutorial"
+  },
+  "onboarding": {
+   "type": "onboarding",
+   "title": "Colaraz Admissions: Client Onboarding",
+   "audience": "admissions teams and decision-makers",
+   "target_seconds": [
+    90,
+    120
+   ],
+   "tts_dir": "08_Voiceover/onboarding"
+  }
+ },
+ "cards": [
+  {
+   "name": "00_intro",
+   "video": "tutorial",
+   "k": "Video tutorial",
+   "t": "Colaraz<br><em>Admissions Hub</em>",
+   "s": "From sign-up to your first application, step by step.",
+   "c": "Sign up|Build your profile|Find programs|Apply & track",
+   "lines": [
+    "i1",
+    "i2"
+   ]
+  },
+  {
+   "name": "c1",
+   "video": "tutorial",
+   "k": "Chapter 1",
+   "t": "Create your<br>account",
+   "s": "Sign up, log in and recover your password.",
+   "n": "01"
+  },
+  {
+   "name": "c2",
+   "video": "tutorial",
+   "k": "Chapter 2",
+   "t": "Your<br>dashboard",
+   "s": "Everything at a glance.",
+   "n": "02"
+  },
+  {
+   "name": "c3",
+   "video": "tutorial",
+   "k": "Chapter 3",
+   "t": "Build your<br>profile",
+   "s": "Six tabs that power every application.",
+   "n": "03"
+  },
+  {
+   "name": "c4",
+   "video": "tutorial",
+   "k": "Chapter 4",
+   "t": "Find your<br>program",
+   "s": "Interests, search, filters and program details.",
+   "n": "04"
+  },
+  {
+   "name": "c5",
+   "video": "tutorial",
+   "k": "Chapter 5",
+   "t": "Track &<br>get help",
+   "s": "Recommendations, applications, scholarships, support.",
+   "n": "05"
+  },
+  {
+   "name": "99_outro",
+   "video": "tutorial",
+   "k": "You're all set",
+   "t": "Start your<br><em>journey today</em>",
+   "s": "admission.colaraz.net",
+   "c": "Create account|Complete profile|Find your program|Apply",
+   "lines": [
+    "o1"
+   ]
+  },
+  {
+   "name": "ob_99_cta",
+   "video": "onboarding",
+   "k": "Colaraz Admissions",
+   "t": "Launch your branded<br><em>admissions portal</em>",
+   "s": "A branded portal, guided profiles, AI matching and clear tracking, all in one place.",
+   "c": "Branded portal|Guided profiles|AI matching|6-stage tracking",
+   "ms": 4500
+  },
+  {
+   "name": "ob_stages",
+   "video": "onboarding",
+   "k": "Application tracking",
+   "t": "Every application,<br><em>six clear stages</em>",
+   "s": "",
+   "stages": "Submitted|Documents|Entry Test|Interview|Offer|Accepted",
+   "ms": 5600
+  }
+ ]
+}

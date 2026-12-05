@@ -1,0 +1,123 @@
+{
+ "_readme": [
+  "Copy to mask.config.json in this folder (gitignored) and replace every REAL_* placeholder with the real identity strings that appear",
+  "on screen in the signed-in account (name, email, phone, date of birth, address, school, city). NEVER commit the real file.",
+  "text: regex replacements applied to every visible text node (pattern = JS regex source, flags = JS regex flags).",
+  "values: exact input.value -> display value (form fields; display only, no input events are fired).",
+  "initials: avatar initials -> persona initials. placeholder_names: default names the portal shows before data loads.",
+  "leak_patterns: regex sources; if any matches visible text or an input value during recording, a leak warning is printed.",
+  "test_data_patterns: regex sources for test records in the live catalog; scenes avoid filming them.",
+  "hide_text_patterns: regex sources for KNOWN, non-actionable backend noise to hide (display only). List each one in DISCREPANCIES.md.",
+  "hide_buttons: exact button labels hidden with that noise (e.g. Retry). error_patterns: extra visible text that stops a scene."
+ ],
+ "persona": {
+  "full_name": "Sarah Ahmed",
+  "first_name": "Sarah",
+  "last_name": "Ahmed",
+  "initials": "SA",
+  "email": "sarah.ahmed@example.com",
+  "phone": "3012345678",
+  "dob_display": "14/03/2007",
+  "dob_iso": "2007-03-14",
+  "address": "21 Garden Town",
+  "school": "City Public High School",
+  "city": "Karachi",
+  "region": "Sindh",
+  "job_title": "Volunteer Tutor",
+  "demo_password": "DemoPass@2026"
+ },
+ "text": [
+  {
+   "pattern": "REAL_FULL_NAME",
+   "flags": "gi",
+   "replace": "Sarah Ahmed"
+  },
+  {
+   "pattern": "\\bREAL_FIRST_NAME\\b",
+   "flags": "g",
+   "replace": "Sarah"
+  },
+  {
+   "pattern": "\\bREAL_LAST_NAME\\b",
+   "flags": "gi",
+   "replace": "Ahmed"
+  },
+  {
+   "pattern": "real\\.email@example\\.invalid",
+   "flags": "gi",
+   "replace": "sarah.ahmed@example.com"
+  },
+  {
+   "pattern": "0?REAL_PHONE_DIGITS",
+   "flags": "g",
+   "replace": "3012345678"
+  },
+  {
+   "pattern": "REAL_STREET_ADDRESS",
+   "flags": "gi",
+   "replace": "21 Garden Town"
+  },
+  {
+   "pattern": "REAL_SCHOOL_NAME",
+   "flags": "gi",
+   "replace": "City Public High School"
+  },
+  {
+   "pattern": "^\\s*DD/MM/YYYY_REAL_DOB\\s*$",
+   "flags": "",
+   "replace": "14/03/2007"
+  },
+  {
+   "pattern": "^REAL_JOB_TITLE$",
+   "flags": "",
+   "replace": "Volunteer Tutor"
+  }
+ ],
+ "values": {
+  "real.email@example.invalid": "sarah.ahmed@example.com",
+  "REAL_PHONE_DIGITS": "3012345678",
+  "REAL_FIRST_NAME": "Sarah",
+  "REAL_LAST_NAME": "Ahmed",
+  "REAL_STREET_ADDRESS": "21 Garden Town",
+  "YYYY-MM-DD_REAL_DOB": "2007-03-14",
+  "REAL_CITY": "Karachi",
+  "REAL_REGION": "Sindh"
+ },
+ "initials": {
+  "RN": "SA",
+  "ST": "SA"
+ },
+ "placeholder_names": [
+  "Student"
+ ],
+ "leak_patterns": [
+  "REAL_FIRST_NAME",
+  "REAL_LAST_NAME",
+  "example\\.invalid",
+  "REAL_PHONE_DIGITS",
+  "REAL_STREET_ADDRESS",
+  "DD/MM/YYYY_REAL_DOB"
+ ],
+ "test_data_patterns": [
+  "test Scholarship",
+  "Test #",
+  "TEST_RECORD_NAME"
+ ],
+ "hide_text_patterns": [
+  "^Scholarship matches could not be loaded",
+  "^Network Error.+",
+  "^Could not load scholarship matches",
+  "chatbot upstream",
+  "returned an HTML error",
+  "Something went wrong",
+  "^Forbidden"
+ ],
+ "hide_buttons": [
+  "Retry",
+  "Retry catalog"
+ ],
+ "error_patterns": [
+  "chatbot upstream",
+  "returned an HTML error"
+ ]
+}

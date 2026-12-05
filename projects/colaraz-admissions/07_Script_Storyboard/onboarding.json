@@ -1,0 +1,34 @@
+{
+ "hook": [
+  ["ob1", "What if every applicant arrived with a complete profile, the right program in mind, and a clear view of what happens next?", "[/dashboard full view, sidebar collapsed; slow push-in on the Profile Completion card]"],
+  ["ob2", "Colaraz Admissions gives your institute its own branded student portal, built to make that happen.", "[/dashboard: expand sidebar via the chevron so 'KSU / King Saud University / Powered by Colaraz' shows; brand/colaraz-admissions-logo.png lower third]"]
+ ],
+ "problem": [
+  ["ob3", "Admissions teams know the pattern: students hunting across scattered pages, missing deadlines, and submitting applications with gaps.", "[/dashboard: Upcoming Deadlines card, then the weekly calendar row (prev/next week arrows)]"],
+  ["ob4", "Colaraz brings the whole journey into one place, from first sign-up to final decision.", "[/login: login page, cursor hovers 'Sign Up' link, cut to the signup form (no submit)]"]
+ ],
+ "portal": [
+  ["ob5", "The portal carries your institute's name, Powered by Colaraz. Here it is running for King Saud University.", "[/dashboard: zoom on expanded sidebar header 'King Saud University / Powered by Colaraz', then hover the sidebar items Dashboard to Scholarships]"],
+  ["ob6", "Students sign up with email, phone, Google or Facebook, and land on a dashboard showing profile completion, active applications and upcoming deadlines.", "[/signup: hover Google / Facebook buttons; cut to /dashboard: Profile Completion card, Active Applications card, Upcoming Deadlines card]"]
+ ],
+ "profile": [
+  ["ob7", "A guided, six-tab profile collects personal details, education, skills, experience, documents and test scores, and financial aid.", "[/profile: click through the tab bar Personal Details, Education, Skills and Extra Curricular, Experience, Documents and Tests, Financial Aid (?tab=preferences); no Save]"],
+  ["ob8", "A completion tracker shows students exactly what's left, helping more applications reach you complete.", "[/profile: zoom 'Profile Completion 40%' badge; cut to /dashboard Profile Completion card '4 items left to complete' + hover Complete Now]"]
+ ],
+ "matching": [
+  ["ob9", "Students set their degree level and up to three fields of interest, and your program catalog opens already filtered for them.", "[/interests: Study Goals degree chips + 'Choose up to 3' field chips (no Save); cut to /programs showing the ACTIVE FILTERS chip]"],
+  ["ob10", "They can search, filter, and open program pages with fees, deadlines and admission requirements.", "[/programs: type in search, hover a program card (Tuition Fee, Deadline); click View Program -> /programs/<id> Program Overview: Tuition Fee, Application Fee, Application Deadline, scroll to Admission Requirements]"],
+  ["ob11", "AI recommendations rank programs and scholarships against each student's profile and goals, and students can re-run matching at any time.", "[/recommendations: header 'Programs picked for your goals' and 'AI-ranked picks built around your career goals, profile and filters'; then sidebar hover Scholarships. Do not linger on the 'Complete your profile' lock card]"]
+ ],
+ "applications": [
+  ["ob12", "Once they apply, every application is tracked across six stages: Submitted, Documents, Entry Test, Interview, Offer, and Accepted.", "[/applications: In Progress / Accepted / Rejected summary cards; animated 6-step stage overlay (Submitted > Documents > Entry Test > Interview > Offer > Accepted), since the demo account has no live applications]"],
+  ["ob13", "A deadlines calendar keeps key dates in front of every applicant.", "[/dashboard: weekly calendar, click Upcoming Deadlines 'View all' -> /deadlines All Deadlines page]"]
+ ],
+ "support": [
+  ["ob14", "And when students get stuck, a built-in Support Agent points them to the right section, or opens a support ticket.", "[/dashboard: click chat bubble bottom right, Support Agent panel 'Online' with 'create a support ticket' hint; type a question, never send]"]
+ ],
+ "cta": [
+  ["ob15", "Colaraz Admissions: a branded portal, guided profiles, AI matching and clear tracking, all in one place.", "[End card: Colaraz Admissions logo, four benefit chips (Branded portal / Guided profiles / AI matching / 6-stage tracking)]"],
+  ["ob16", "Launch your branded admissions portal with Colaraz.", "[End card CTA: 'Launch your branded admissions portal with Colaraz', lime #9CC145 on charcoal #2E2728]"]
+ ]
+}
